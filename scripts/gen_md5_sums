@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+#
+# Generates the md5sums for all the files within a folder.
+# 
+# Usage: gen_md5_sums DIR
+#
+
+input_dir=$1
+
+find ${input_dir} -type f print0 | xargs -0 md5sum > \
+     ${input_dir}/checksums.md5
