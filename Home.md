@@ -12,7 +12,7 @@ so that you can verify the integrity of the zip files.*
 - [Density map network - original](files/tf_density_count.zip)
 
 ## Other networks
-- [Maximum local count network - original](files/tf_max_count.zip)
+- [Maximum local count network - original (7x7 pixels subregions)](files/tf_max_count.zip)
 
 ## Checksums
 - [md5sums](files/checksums.md5)
