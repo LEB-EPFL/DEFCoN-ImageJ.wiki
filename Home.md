@@ -8,6 +8,6 @@ SavedModelBundles. Unzip them anywhere you like and specify the path
 to the folders when using the plugin. *The md5sums are also included
 so that you can verify the integrity of the zip files.*
 
-- [Density map network](files/tf_density_count.zip)
-- [Maximum local count network](files/tf_max_count.zip)
+- [Density map network - Original](files/tf_density_count.zip)
+- [Maximum local count network - Original](files/tf_max_count.zip)
 - [md5sums](files/checksums.md5)
